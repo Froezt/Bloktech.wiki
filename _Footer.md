@@ -1,8 +1,12 @@
 # **Desk research Progressive enhancement**
 ## **Zoektermen:**
 Progressive enhancement betekenis
+
 Progressive enhancement frontend development
+
 Progressive enhancement examples
+
+
 ## Bevindingen:
 ### Betekenis: Progressive enhancement is het proces dat je gebruikt bij het coderen van een website. Dit proces bestaat uit verschillende fases waarbij er steeds meer word toegevoegd aan een website.
 Werking: Progressive enhancement begint bij “cutting the mustard”, in deze fase word de basiservaring van alle browsers in elkaar gezet met HTML en een beetje CSS. Doormiddel van feature detection maak je dan onderscheid tussen de nieuwe en verouderde browsers. Wanneer de browsers de test doorstaan, wordt de javascript ingeladen en word de “enhanced” tag binnen de css toegevoegd.
